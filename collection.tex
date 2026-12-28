@@ -1,0 +1,43 @@
+\documentclass[UTF8,fontset=none,scheme=plain]{ctexart}
+\usepackage{tikz,multicol}
+\input{../../build/options.tex}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\definecolor{deep}{HTML}{16313C}
+\definecolor{warm}{HTML}{A03A24}
+\definecolor{pale}{HTML}{F8F3E8}
+\newcommand\point[1]{\fontsize{#1bp}{\dimexpr #1bp+6bp}\selectfont}
+\newcommand\mast[2]{{\YBHibmplexmono\color{accent}\point{9}SHANHE  /  TYPE COLLECTION \hfill #1 \quad / \quad 02\par}
+\smallskip{\color{accent}\rule{\linewidth}{.7pt}}\par\bigskip
+{\YBHSans\bfseries\point{10}#2\par}\medskip}
+\newcommand\entry[3]{\par\vfill{\color{accent!28}\rule{\linewidth}{.45pt}}\par\smallskip
+{\YBHSans\point{9}\color{accent}#1\hfill{\YBHibmplexmono #2}\par}
+\smallskip{#3\par}}
+\begin{document}
+\color{deep}
+\mast{01}{手写与地域字形 \quad / \quad 台标、日文与中文衍生}
+{\YBHiansui\point{34}臺灣的山河與遠方\par}
+{\YBHroboto\point{11}\color{accent}Iansui \quad / \quad YBH WK Taiwan\par}
+\entry{芫荽 · 台湾字形与缺字回退}{01 \quad IANSUI}{\YBHWKtw\point{17}臺北的雨 \quad 汉字 \quad \ifdefined\WF 𠀀\quad\fi River}
+\entry{濑户字体 · 日文原版}{02 \quad SETO}{\YBHseto\point{20}青空の下で、また会おう。}
+\entry{小赖字体 · 中文改版}{03 \quad XIAOLAI}{\YBHxiaolai\point{20}沿着河岸走，看见春天。}
+\entry{手写杂书体 · 私人书信}{04 \quad 851 ZATSU}{\YBHzatsu\point{22}一封手写的信，风从河上来。}
+\entry{粉圆 · 亲和短句}{05 \quad JF OPEN HUNINN}{\YBHhuninn\point{20}下一站，星期天}
+\vfill
+{\color{accent}\rule{15mm}{1pt}}\par
+\smallskip{\YBHSans\point{9}山河入卷 \hfill 字形选集 \quad / \quad 手写篇\par}
+\clearpage
+\color{deep}
+\mast{02}{展示与西文 \quad / \quad 海报、数据与点阵}
+{\YBHbebasneue\point{39}\color{warm}RIVER NOTES \hfill 2027\par}
+{\YBHibmplexmono\point{9}06 \quad BEBAS NEUE\par}
+\entry{得意黑 · 斜体标题}{07 \quad SMILEY SANS}{\YBHsmiley\point{23}山海相逢，正当此时}
+\entry{无界黑 · 活动主标题}{08 \quad UNBOUNDED SANS}{\YBHunbounded\point{22}越过山巅，向远方}
+\entry{圆润与棱角 · 两种日文字形}{09 / 10 \quad 851 MKPOP + GKKTT}{\YBHmkpop\point{16}放課後の小さな作品展\hfill{\YBHgkktt 未来都市計画}}
+\entry{点阵 · 复古标签}{11 \quad GNU UNIFONT}{\YBHunifont\point{20}山河入卷 16 x 16}
+\entry{西文 · 说明文字}{12 \quad ROBOTO}{\YBHroboto\point{17}The river at dawn, 06:40.}
+\entry{等宽 · 数据与代码}{13 \quad IBM PLEX MONO}{\YBHibmplexmono\point{15}GRID 01 / 0123456789}
+\vfill
+{\color{warm}\rule{15mm}{1pt}}\par
+\smallskip{\YBHSans\point{9}山河入卷 \hfill 字形选集 \quad / \quad 展示篇\par}
+\end{document}

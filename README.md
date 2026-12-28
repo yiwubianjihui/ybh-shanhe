@@ -6,6 +6,14 @@
 
 [青黛 B5](proofs/jade.pdf) · [靛蓝双栏 A4](proofs/indigo.pdf) · [朱砂 A5](proofs/red.pdf) · [多语言与表情](proofs/languages.pdf) · [原八页样张](proofs/review.pdf) · [公式对照版](proofs/alternate.pdf)
 
+## 字形选集 v0.2.0
+
+[两页实样](proofs/collection.pdf) · [安装、逐款许可与用法](docs/COLLECTION.md)
+
+![手写、台标、展示与西文样张](proofs/collection.png)
+
+通过 --wk iansui 启用芫荽台标，通过 --latin roboto 选择正文西文。可选 13 款字形，均为项目内下载。默认配置不要求安装扩展字体。
+
 ## 第一次排版
 
 安装 Python 3.8+ 和带 XeLaTeX、ctex、Fandol、TikZ、unicode-math、TeX Gyre 及 New Computer Modern 的 TeX Live。下载解压仓库，在根目录运行
@@ -26,11 +34,11 @@
 | margin | 四边统一，16 至 55 mm | 22 |
 | theme | jade、indigo、cinnabar、plum、mono | jade |
 | accent | 六位十六进制，不加井号，留空跟随主题 | 空 |
-| titlefont | serif、xiaowei、mashan | serif |
+| titlefont | serif、xiaowei、mashan 或字形选集中的中日文字体 | serif |
 | text、math、heading | 各自独立选 serif 或 sans | serif、serif、sans |
 | size、leading | 正文 9 至 18 bp，行距为字号的 1.25 至 2.6 倍，填写实际 bp 值 | 12、23 |
 | indent、columns | 首行缩进 0 至 4 em，栏数 1 或 2 | 2、1 |
-| profile | auto、full、portable | auto |
+| wk | tc、iansui，使用明确的台湾段落命令 | tc |\n| latin | auto、roboto、ibmplexmono、bebasneue | auto |\n| profile | auto、full、portable | auto |
 
 纸宽 100 至 450 mm，高 140 至 600 mm。版心高至少 90 mm，宽至少为栏数乘 68 mm。长标题、极端字号和特殊公式需检查分页。
 

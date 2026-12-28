@@ -11,5 +11,7 @@
   "leading": 23,
   "indent": 2,
   "columns": 1,
-  "profile": "auto"
+  "profile": "auto",
+  "latin": "auto",
+  "wk": "tc"
 }
