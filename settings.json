@@ -1,0 +1,15 @@
+{
+  "paper": "b5",
+  "margin": 22,
+  "theme": "jade",
+  "accent": "",
+  "titlefont": "serif",
+  "text": "serif",
+  "math": "serif",
+  "heading": "sans",
+  "size": 12,
+  "leading": 23,
+  "indent": 2,
+  "columns": 1,
+  "profile": "auto"
+}

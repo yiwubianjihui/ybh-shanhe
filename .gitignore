@@ -1,0 +1,12 @@
+*.log
+*.aux
+*.out
+*.ttf
+*.otf
+*.ttc
+__pycache__/
+templates/shanhe/fonts/
+templates/shanhe/marks/
+templates/shanhe/*.pdf
+machine.tex
+build/
